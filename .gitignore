@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+dev-dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# IDE & OS files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
+
+# Testing & Deployment caches
+coverage/
+.vercel/
+.aistudio/
+.gemini/
+.antigravity/

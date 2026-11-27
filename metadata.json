@@ -1,0 +1,5 @@
+{
+  "name": "BlockCraft",
+  "description": "A complete procedural 3D voxel sandbox survival game in the browser with infinite terrain, biomes, crafting, mobs, day/night lighting, and local world saves.",
+  "requestFramePermissions": []
+}
